@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T14:48:52.948Z",
+  "updatedAt": "2026-12-04T02:35:07.773Z",
   "entries": [
     {
       "url": "https://scjgj.cq.gov.cn/zfxxgk_225/zcwj/xzgfxwj/202608/t20260820_15956666.html",
@@ -197,6 +197,15 @@
       "keyword": "OPC社区",
       "province": "辽宁",
       "foundAt": "2026-11-20T09:15:15.440Z",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.dlhitech.gov.cn/news/view_80191.html",
+      "title": "关于兑现2026年度第一批OPC企业 “AI资源支持”补...",
+      "sourceId": "dl-hitech-policy",
+      "keyword": "OPC",
+      "province": "辽宁",
+      "foundAt": "2026-12-04T02:35:35.762Z",
       "status": "pending"
     }
   ]
