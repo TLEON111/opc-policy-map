@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T12:55:56.214Z",
+  "updatedAt": "2026-12-17T05:16:11.681Z",
   "entries": [
     {
       "url": "https://scjgj.cq.gov.cn/zfxxgk_225/zcwj/xzgfxwj/202608/t20260820_15956666.html",
@@ -206,6 +206,15 @@
       "keyword": "OPC",
       "province": "辽宁",
       "foundAt": "2026-12-04T02:35:35.762Z",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.dlhitech.gov.cn/news/view_80237.html",
+      "title": "关于公开征求《大连高新区支持OPC发展若干措施（修订征求...",
+      "sourceId": "dl-hitech-policy",
+      "keyword": "OPC",
+      "province": "辽宁",
+      "foundAt": "2026-12-17T05:16:47.096Z",
       "status": "pending"
     }
   ]
