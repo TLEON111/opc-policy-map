@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:16:01.001Z",
+  "updatedAt": "2026-12-26T07:52:01.076Z",
   "entries": [
     {
       "url": "https://scjgj.cq.gov.cn/zfxxgk_225/zcwj/xzgfxwj/202608/t20260820_15956666.html",
@@ -215,6 +215,15 @@
       "keyword": "OPC",
       "province": "辽宁",
       "foundAt": "2026-12-17T05:16:47.096Z",
+      "status": "pending"
+    },
+    {
+      "url": "https://kjj.wuhan.gov.cn/zzzq/zzzq_tzgg/202612/t20261225_2903553.shtml",
+      "title": "关于转发《省科技厅关于开展2027年度湖北省人工智能OPC生态社区备案工作的通知》的通知",
+      "sourceId": "wh-kjj-tzgg",
+      "keyword": "人工智能OPC",
+      "province": "湖北",
+      "foundAt": "2026-12-26T07:52:27.856Z",
       "status": "pending"
     }
   ]
