@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:51:57.141Z",
+  "updatedAt": "2026-12-28T05:34:17.247Z",
   "entries": [
     {
       "url": "https://scjgj.cq.gov.cn/zfxxgk_225/zcwj/xzgfxwj/202608/t20260820_15956666.html",
@@ -224,6 +224,42 @@
       "keyword": "人工智能OPC",
       "province": "湖北",
       "foundAt": "2026-12-26T07:52:27.856Z",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.bjhd.gov.cn/ztzx/2026/opc/stsj/cygs/202612/t20261228_4841867.shtml",
+      "title": "让数字分身“上岗”，为内容生产提速——明芒智慧探索“小团队、轻组织、重场景”的OPC创业路径",
+      "sourceId": "bj-hd-opc",
+      "keyword": "OPC创业",
+      "province": "北京",
+      "foundAt": "2026-12-28T05:34:22.282Z",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.bjhd.gov.cn/ztzx/2026/opc/cccf/202612/t20261228_4841870.shtml",
+      "title": "OPC超级场景共创计划全国征集启动",
+      "sourceId": "bj-hd-opc",
+      "keyword": "OPC",
+      "province": "北京",
+      "foundAt": "2026-12-28T05:34:22.282Z",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.bjhd.gov.cn/ztzx/2026/opc/cccf/202612/t20261228_4841869.shtml",
+      "title": "海淀区人工智能OPC生态服务联盟扩容",
+      "sourceId": "bj-hd-opc",
+      "keyword": "人工智能OPC",
+      "province": "北京",
+      "foundAt": "2026-12-28T05:34:22.282Z",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.bjhd.gov.cn/ztzx/2026/opc/cccf/202612/t20261228_4841866.shtml",
+      "title": "“单人成军”之后，如何走得更远——2026中关村人工智能OPC创业者大会观察",
+      "sourceId": "bj-hd-opc",
+      "keyword": "人工智能OPC",
+      "province": "北京",
+      "foundAt": "2026-12-28T05:34:22.282Z",
       "status": "pending"
     }
   ]
