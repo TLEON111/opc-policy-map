@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T08:52:52.096Z",
+  "updatedAt": "2026-12-30T05:40:55.840Z",
   "entries": [
     {
       "url": "https://scjgj.cq.gov.cn/zfxxgk_225/zcwj/xzgfxwj/202608/t20260820_15956666.html",
@@ -260,6 +260,15 @@
       "keyword": "人工智能OPC",
       "province": "北京",
       "foundAt": "2026-12-28T05:34:22.282Z",
+      "status": "pending"
+    },
+    {
+      "url": "https://qydjfw.qingdao.gov.cn/OPC_Index.dhtml",
+      "title": "OPC创业服务",
+      "sourceId": "qd-qydj-opc",
+      "keyword": "OPC创业",
+      "province": "山东",
+      "foundAt": "2026-12-30T05:41:08.471Z",
       "status": "pending"
     }
   ]
