@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T08:40:30.955Z",
+  "updatedAt": "2027-01-01T01:18:02.581Z",
   "entries": [
     {
       "url": "https://scjgj.cq.gov.cn/zfxxgk_225/zcwj/xzgfxwj/202608/t20260820_15956666.html",
@@ -269,6 +269,15 @@
       "keyword": "OPC创业",
       "province": "山东",
       "foundAt": "2026-12-30T05:41:08.471Z",
+      "status": "pending"
+    },
+    {
+      "url": "https://www.dlhitech.gov.cn/news/view_80301.html",
+      "title": "辽宁省首批六家省级OPC社区名单公布，大连高新区两家上榜",
+      "sourceId": "dl-hitech-policy",
+      "keyword": "OPC社区",
+      "province": "辽宁",
+      "foundAt": "2027-01-01T01:18:36.191Z",
       "status": "pending"
     }
   ]
